@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:16
+    container_name: mini_erp_v2_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: mini_erp_v2
+    ports:
+      # 5432 = PostgreSQL di sistema, 5433 = v1, 5434 = v2.
+      # Cosi' i tre database convivono senza collidere.
+      - "5434:5432"
+    volumes:
+      - pgdata_v2:/var/lib/postgresql/data
+
+volumes:
+  pgdata_v2:

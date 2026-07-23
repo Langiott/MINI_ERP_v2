@@ -1,0 +1,145 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Lettura della lista" id="seq">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t" value="Apertura di /dipendenti" style="text;html=1;fontSize=20;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="400" y="15" width="350" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="la lettura della lista &#8212; il caso che cambia di piu' rispetto alla v1" style="text;html=1;fontSize=12;align=center;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="375" y="42" width="400" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- ===== attori ===== -->
+        <mxCell id="a1" value="BROWSER&#10;dell'utente" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="80" width="130" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="page.tsx" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="310" y="80" width="130" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="Prisma" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="510" y="80" width="120" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="PostgreSQL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="690" y="80" width="120" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="Tabella&#10;(nel browser)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="880" y="80" width="130" height="42" as="geometry" />
+        </mxCell>
+
+        <!-- ===== lifelines ===== -->
+        <mxCell id="l1" style="endArrow=none;dashed=1;html=1;strokeColor=#6c8ebf;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="125" y="122" as="sourcePoint" /><mxPoint x="125" y="690" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l2" style="endArrow=none;dashed=1;html=1;strokeColor=#d6b656;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="375" y="122" as="sourcePoint" /><mxPoint x="375" y="690" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l3" style="endArrow=none;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="570" y="122" as="sourcePoint" /><mxPoint x="570" y="690" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l4" style="endArrow=none;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="750" y="122" as="sourcePoint" /><mxPoint x="750" y="690" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l5" style="endArrow=none;dashed=1;html=1;strokeColor=#6c8ebf;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="945" y="122" as="sourcePoint" /><mxPoint x="945" y="690" as="targetPoint" /></mxGeometry></mxCell>
+
+        <!-- ===== confine ===== -->
+        <mxCell id="banda" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=none;opacity=45;" vertex="1" parent="1">
+          <mxGeometry x="230" y="130" width="40" height="565" as="geometry" />
+        </mxCell>
+        <mxCell id="confl" value="BROWSER" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#d79b00;align=center;" vertex="1" parent="1">
+          <mxGeometry x="120" y="700" width="110" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="confr" value="SERVER" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#d79b00;align=center;" vertex="1" parent="1">
+          <mxGeometry x="275" y="700" width="110" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="httplab" value="una richiesta sola" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#d79b00;align=center;horizontal=0;" vertex="1" parent="1">
+          <mxGeometry x="235" y="330" width="30" height="140" as="geometry" />
+        </mxCell>
+
+        <!-- ===== ANDATA ===== -->
+        <mxCell id="s1" value="" style="endArrow=block;html=1;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="125" y="175" as="sourcePoint" /><mxPoint x="375" y="175" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s1t" value="&#9312; l'utente apre localhost:3000/dipendenti" style="text;html=1;fontSize=11;align=center;fontColor=#a06800;" vertex="1" parent="1">
+          <mxGeometry x="115" y="153" width="280" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s2" value="" style="endArrow=block;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="375" y="245" as="sourcePoint" /><mxPoint x="570" y="245" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s2t" value="&#9313; findMany({ include: reparto })" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="358" y="223" width="230" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s3" value="" style="endArrow=block;html=1;strokeColor=#b85450;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="570" y="310" as="sourcePoint" /><mxPoint x="750" y="310" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s3t" value="&#9314; SELECT con JOIN sul reparto" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="555" y="288" width="215" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- ===== RITORNO ===== -->
+        <mxCell id="r1" value="" style="endArrow=open;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="750" y="375" as="sourcePoint" /><mxPoint x="570" y="375" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="r1t" value="&#9315; le righe della tabella" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="555" y="353" width="215" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r2" value="" style="endArrow=open;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="570" y="440" as="sourcePoint" /><mxPoint x="375" y="440" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="r2t" value="&#9316; elenco dei dipendenti" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="360" y="418" width="225" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p5" value="&#9317; il server costruisce la pagina&#10;con i dipendenti gia' dentro" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=8;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="290" y="480" width="250" height="46" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r3" value="" style="endArrow=open;dashed=1;html=1;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="375" y="570" as="sourcePoint" /><mxPoint x="125" y="570" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="r3t" value="&#9318; HTML completo, con i dati dentro" style="text;html=1;fontSize=11;align=center;fontColor=#a06800;" vertex="1" parent="1">
+          <mxGeometry x="110" y="548" width="290" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s4" value="" style="endArrow=block;html=1;strokeColor=#6c8ebf;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="125" y="640" as="sourcePoint" /><mxPoint x="945" y="640" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s4t" value="&#9319; l'utente vede subito la tabella piena &#8212; poi arrivano le caselle di selezione e i pulsanti" style="text;html=1;fontSize=11;align=center;fontColor=#3d5a80;" vertex="1" parent="1">
+          <mxGeometry x="200" y="618" width="670" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- ===== CONFRONTO ===== -->
+        <mxCell id="cmp" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="740" width="1030" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="cmpt" value="&lt;b&gt;COME ERA NELLA v1&lt;/b&gt;" style="text;html=1;fontSize=12;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="80" y="752" width="300" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="v1a" value="&#9312; arriva una pagina VUOTA&#10;&#9313; useEffect parte&#10;&#9314; fetch('/api/dipendenti')" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="780" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v1b" value="&#9315; il server legge il database&#10;&#9316; risponde in JSON&#10;&#9317; setDipendenti(dati)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="330" y="780" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v1c" value="&#9318; React ridisegna&#10;&#9319; SOLO ORA si vede la tabella" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="580" y="780" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v1n" value="&lt;b&gt;Due viaggi invece di uno.&lt;/b&gt;&#10;&#10;E in mezzo l'utente vedeva&#10;una tabella vuota." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="830" y="780" width="240" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ===== note ===== -->
+        <mxCell id="n1" value="&lt;b&gt;Come si verifica&lt;/b&gt;&#10;&#10;Apri gli strumenti di sviluppo del browser,&#10;scheda Network, e ricarica la pagina.&#10;&#10;Non c'e' nessuna chiamata a /api/dipendenti:&#10;i nomi dei dipendenti sono gia' dentro l'HTML&#10;della prima risposta." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="820" y="160" width="270" height="130" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n2" value="&lt;b&gt;Perche' non servono useState e useEffect&lt;/b&gt;&#10;&#10;Servivano per tenere in memoria dei dati che&#10;arrivavano DOPO, e per andarli a prendere.&#10;&#10;Qui i dati ci sono gia' quando la pagina viene&#10;costruita: non c'e' niente da aspettare, quindi&#10;non c'e' niente da tenere in memoria." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="820" y="320" width="270" height="140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n3" value="&lt;b&gt;Nota&lt;/b&gt;&#10;&#10;Le API in app/api/ esistono ancora,&#10;ma la schermata non le usa:&#10;servono a Postman e ad altri programmi." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;dashed=1;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="820" y="490" width="270" height="90" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

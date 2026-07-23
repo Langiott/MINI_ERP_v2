@@ -1,0 +1,135 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Creazione" id="seq3">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t" value="Creazione di un dipendente" style="text;html=1;fontSize=20;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="400" y="15" width="350" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="creaDipendente() &#8212; le regole controllate due volte, con lo stesso file" style="text;html=1;fontSize=12;align=center;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="355" y="42" width="440" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- attori -->
+        <mxCell id="a1" value="FormDipendente&#10;(browser)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="140" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="schemas.ts" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="240" y="80" width="120" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="actions.ts" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="480" y="80" width="120" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="Prisma" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="670" y="80" width="110" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="PostgreSQL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="850" y="80" width="120" height="42" as="geometry" />
+        </mxCell>
+
+        <!-- lifelines -->
+        <mxCell id="l1" style="endArrow=none;dashed=1;html=1;strokeColor=#6c8ebf;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="122" as="sourcePoint" /><mxPoint x="120" y="800" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l2" style="endArrow=none;dashed=1;html=1;strokeColor=#9673a6;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="300" y="122" as="sourcePoint" /><mxPoint x="300" y="800" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l3" style="endArrow=none;dashed=1;html=1;strokeColor=#82b366;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="540" y="122" as="sourcePoint" /><mxPoint x="540" y="800" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l4" style="endArrow=none;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="725" y="122" as="sourcePoint" /><mxPoint x="725" y="800" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l5" style="endArrow=none;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="910" y="122" as="sourcePoint" /><mxPoint x="910" y="800" as="targetPoint" /></mxGeometry></mxCell>
+
+        <!-- confine -->
+        <mxCell id="banda" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=none;opacity=45;" vertex="1" parent="1">
+          <mxGeometry x="400" y="130" width="40" height="675" as="geometry" />
+        </mxCell>
+        <mxCell id="confl" value="BROWSER" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#d79b00;align=center;" vertex="1" parent="1">
+          <mxGeometry x="290" y="810" width="110" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="confr" value="SERVER" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#d79b00;align=center;" vertex="1" parent="1">
+          <mxGeometry x="445" y="810" width="110" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- passi -->
+        <mxCell id="p0" value="&#9312; l'utente compila e preme Salva" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;align=left;spacingLeft=8;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="35" y="145" width="230" height="34" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s1" value="" style="endArrow=block;html=1;strokeColor=#9673a6;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="120" y="215" as="sourcePoint" /><mxPoint x="300" y="215" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s1t" value="&#9313; controllo nel browser" style="text;html=1;fontSize=11;align=center;fontColor=#6a4c93;" vertex="1" parent="1">
+          <mxGeometry x="112" y="193" width="200" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r1" value="" style="endArrow=open;dashed=1;html=1;strokeColor=#9673a6;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="300" y="265" as="sourcePoint" /><mxPoint x="120" y="265" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="r1t" value="&#9314; se manca qualcosa, il messaggio&#10;compare sotto il campo e si ferma qui" style="text;html=1;fontSize=11;align=center;fontColor=#6a4c93;" vertex="1" parent="1">
+          <mxGeometry x="95" y="228" width="235" height="32" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s2" value="" style="endArrow=block;html=1;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="120" y="330" as="sourcePoint" /><mxPoint x="540" y="330" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s2t" value="&#9315; creaDipendente(dati) &#8212; sembra una funzione normale, ma gira sul server" style="text;html=1;fontSize=11;align=center;fontColor=#a06800;" vertex="1" parent="1">
+          <mxGeometry x="115" y="308" width="450" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s3" value="" style="endArrow=block;html=1;strokeColor=#9673a6;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="540" y="395" as="sourcePoint" /><mxPoint x="300" y="395" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s3t" value="&#9316; STESSO controllo, di nuovo" style="text;html=1;fontSize=11;align=center;fontColor=#6a4c93;" vertex="1" parent="1">
+          <mxGeometry x="300" y="373" width="240" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s4" value="" style="endArrow=block;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="540" y="465" as="sourcePoint" /><mxPoint x="725" y="465" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s4t" value="&#9317; create() con connectOrCreate" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="520" y="443" width="225" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s5" value="" style="endArrow=block;html=1;strokeColor=#b85450;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="725" y="530" as="sourcePoint" /><mxPoint x="910" y="530" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s5t" value="&#9318; INSERT &#8212; e il reparto viene creato&#10;se non esiste ancora" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="700" y="493" width="235" height="32" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r2" value="" style="endArrow=open;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="910" y="590" as="sourcePoint" /><mxPoint x="540" y="590" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="r2t" value="&#9319; salvato" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="620" y="568" width="210" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p8" value="&#9320; revalidatePath('/dipendenti')&#10;&#10;il server rifa' la pagina con dentro&#10;anche il dipendente appena creato" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="450" y="620" width="270" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r3" value="" style="endArrow=open;dashed=1;html=1;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="540" y="730" as="sourcePoint" /><mxPoint x="120" y="730" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="r3t" value="&#9321; { ok: true } + la pagina gia' aggiornata" style="text;html=1;fontSize=11;align=center;fontColor=#a06800;" vertex="1" parent="1">
+          <mxGeometry x="130" y="708" width="400" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p10" value="&#9322; la finestra si chiude&#10;e la riga nuova e' gia' nella tabella" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="750" width="250" height="46" as="geometry" />
+        </mxCell>
+
+        <!-- note -->
+        <mxCell id="n1" value="&lt;b&gt;Perche' si controlla DUE volte&lt;/b&gt;&#10;&#10;Nel browser: per rispondere subito, senza&#10;far aspettare l'utente per un campo vuoto.&#10;&#10;Sul server: perche' il controllo del browser&#10;si puo' aggirare. Chiunque puo' mandare dati&#10;a mano con Postman.&#10;&#10;&lt;b&gt;Ma le regole sono scritte una volta sola:&lt;/b&gt;&#10;lib/schemas.ts, usato da tutti e due.&#10;Stessi controlli, stessi messaggi." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="150" width="290" height="200" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n2" value="&lt;b&gt;Nella v1 servivano due viaggi&lt;/b&gt;&#10;&#10;&#9312; POST per salvare&#10;&#9313; ricarica() &#8594; GET per rileggere tutto&#10;&#10;Qui il viaggio e' uno: il server risponde&#10;gia' con la pagina aggiornata." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="380" width="290" height="130" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n3" value="&lt;b&gt;connectOrCreate&lt;/b&gt;&#10;&#10;Se scegli un reparto che non e' mai stato&#10;usato, viene creato in quel momento.&#10;Se esiste gia', il dipendente ci viene&#10;semplicemente collegato.&#10;&#10;E' la stessa funzione della v1." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="540" width="290" height="140" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

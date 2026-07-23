@@ -1,0 +1,126 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Eliminazione singola" id="seq5">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t" value="Eliminazione di un dipendente" style="text;html=1;fontSize=20;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="390" y="15" width="380" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="eliminaDipendente(id)" style="text;html=1;fontSize=12;align=center;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="440" y="42" width="280" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a1" value="Tabella&#10;(browser)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="130" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="ConfermaElimina&#10;(browser)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="240" y="80" width="140" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="actions.ts" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="500" y="80" width="120" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="Prisma" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="690" y="80" width="110" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="PostgreSQL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="860" y="80" width="120" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l1" style="endArrow=none;dashed=1;html=1;strokeColor=#6c8ebf;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="115" y="122" as="sourcePoint" /><mxPoint x="115" y="790" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l2" style="endArrow=none;dashed=1;html=1;strokeColor=#6c8ebf;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="310" y="122" as="sourcePoint" /><mxPoint x="310" y="790" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l3" style="endArrow=none;dashed=1;html=1;strokeColor=#82b366;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="560" y="122" as="sourcePoint" /><mxPoint x="560" y="790" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l4" style="endArrow=none;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="745" y="122" as="sourcePoint" /><mxPoint x="745" y="790" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="l5" style="endArrow=none;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="920" y="122" as="sourcePoint" /><mxPoint x="920" y="790" as="targetPoint" /></mxGeometry></mxCell>
+
+        <mxCell id="banda" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=none;opacity=45;" vertex="1" parent="1">
+          <mxGeometry x="415" y="130" width="40" height="665" as="geometry" />
+        </mxCell>
+        <mxCell id="confl" value="BROWSER" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#d79b00;align=center;" vertex="1" parent="1">
+          <mxGeometry x="305" y="800" width="110" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="confr" value="SERVER" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#d79b00;align=center;" vertex="1" parent="1">
+          <mxGeometry x="460" y="800" width="110" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s1" value="" style="endArrow=block;html=1;strokeColor=#6c8ebf;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="115" y="185" as="sourcePoint" /><mxPoint x="310" y="185" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s1t" value="&#9312; l'utente preme Elimina" style="text;html=1;fontSize=11;align=center;fontColor=#3d5a80;" vertex="1" parent="1">
+          <mxGeometry x="105" y="163" width="215" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p2" value="&#9313; si apre &quot;Confermi l'eliminazione?&quot;&#10;con nome e cognome nel messaggio" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="185" y="215" width="255" height="46" as="geometry" />
+        </mxCell>
+
+        <mxCell id="alt" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="285" width="940" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="altl" value="se l'utente annulla" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="285" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="altt" value="la finestra si chiude e non succede niente: nessuna chiamata al server, il dipendente resta dov'e'" style="text;html=1;fontSize=11;align=center;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="90" y="315" width="880" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s2" value="" style="endArrow=block;html=1;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="310" y="405" as="sourcePoint" /><mxPoint x="560" y="405" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s2t" value="&#9314; l'utente conferma &#8594; eliminaDipendente(7)" style="text;html=1;fontSize=11;align=center;fontColor=#a06800;" vertex="1" parent="1">
+          <mxGeometry x="270" y="383" width="330" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p4" value="&#9315; l'id e' un numero valido?" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=left;spacingLeft=8;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="470" y="435" width="210" height="34" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s3" value="" style="endArrow=block;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="560" y="505" as="sourcePoint" /><mxPoint x="745" y="505" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s3t" value="&#9316; delete({ where: { id: 7 } })" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="540" y="483" width="225" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s4" value="" style="endArrow=block;html=1;strokeColor=#b85450;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="745" y="570" as="sourcePoint" /><mxPoint x="920" y="570" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="s4t" value="&#9317; DELETE FROM Dipendenti" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="720" y="548" width="230" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r1" value="" style="endArrow=open;dashed=1;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="920" y="630" as="sourcePoint" /><mxPoint x="560" y="630" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="r1t" value="&#9318; eliminato &#8212; oppure P2025 / P2003" style="text;html=1;fontSize=11;align=center;fontColor=#9c2b28;" vertex="1" parent="1">
+          <mxGeometry x="580" y="608" width="320" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p7" value="&#9319; revalidatePath('/dipendenti')" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="470" y="655" width="250" height="36" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r2" value="" style="endArrow=open;dashed=1;html=1;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="560" y="740" as="sourcePoint" /><mxPoint x="115" y="740" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="r2t" value="&#9320; { ok: true } &#8212; la riga sparisce dalla tabella" style="text;html=1;fontSize=11;align=center;fontColor=#a06800;" vertex="1" parent="1">
+          <mxGeometry x="130" y="718" width="400" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n1" value="&lt;b&gt;I due codici di Prisma&lt;/b&gt;&#10;&#10;&lt;b&gt;P2025&lt;/b&gt; il dipendente non c'e'&#10;&#8594; &quot;Dipendente non trovato&quot;&#10;&#10;&lt;b&gt;P2003&lt;/b&gt; e' agganciato ad altri dati&#10;&#8594; &quot;collegato ad altri dati&quot;&#10;&#10;Sono gli stessi due della v1." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="150" width="270" height="155" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n2" value="&lt;b&gt;Il reparto non viene toccato&lt;/b&gt;&#10;&#10;Eliminando un dipendente il suo reparto&#10;resta: puo' servire ad altri.&#10;&#10;Al contrario, eliminando un reparto i suoi&#10;dipendenti restano, ma senza reparto." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="335" width="270" height="135" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n3" value="&lt;b&gt;Se qualcosa va storto&lt;/b&gt;&#10;&#10;Il messaggio compare in alto nella pagina,&#10;in rosso, e si puo' chiudere.&#10;&#10;La tabella resta com'era: niente e' stato&#10;eliminato per davvero." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;dashed=1;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="500" width="270" height="135" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

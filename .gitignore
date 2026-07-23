@@ -1,0 +1,18 @@
+# dipendenze
+/node_modules
+
+# build di Next.js
+/.next/
+/out/
+next-env.d.ts
+
+# variabili d'ambiente — .env.example invece va versionato
+.env
+.env*.local
+
+# Prisma: il client generato si ricrea con `prisma generate`
+/lib/generated/
+
+# sistema
+.DS_Store
+*.log
