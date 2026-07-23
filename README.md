@@ -1,9 +1,6 @@
 # MINI_ERP v2
 
-Gestionale minimale a scopo didattico. Anagrafica dipendenti con reparti:
-elenco, ricerca, creazione, modifica, eliminazione singola e multipla.
-
-Un'unica applicazione Next.js in TypeScript — schermata e API nello stesso
+Gestionale minimale a scopo didattico. Anagrafica dipendenti con reparti: elenco, ricerca, creazione, modifica, eliminazione singola e multipla. Un'unica applicazione Next.js in TypeScript — schermata e API nello stesso
 programma — con PostgreSQL in un container Docker.
 
 ![La schermata dei dipendenti](img/tabella.png)
