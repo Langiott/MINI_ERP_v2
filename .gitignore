@@ -6,6 +6,9 @@
 /out/
 next-env.d.ts
 
+# cache di TypeScript: si rigenera da sola a ogni compilazione
+*.tsbuildinfo
+
 # variabili d'ambiente — .env.example invece va versionato
 .env
 .env*.local
